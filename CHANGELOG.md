@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.18 — 2026-12-20
+
+- Adopts the maelys-release candidate `36195ed`, whose `tap.yml` ends by
+  installing the published formula as a new user does, on runners that have
+  neither the tap nor any trust. This formula depends on nothing else of the
+  tap, so `brew install maelys-dev/tap/maelys-pilot` must succeed as it is.
+  The trial is that the job starts after the publication, on both bottle
+  runners, and says so in the run's summary.
+- Nothing else changes here.
+
 ## 0.4.17 — 2026-11-13
 
 - Adopts the maelys-release candidate `d913090`, whose `cut` takes
