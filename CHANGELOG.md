@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The formula template no longer names its placeholders in a comment. The
+  render replaces them there too, and the comment became a line of 197
+  characters, which `brew style` refuses since Homebrew 7.0.14: 0.4.18 is
+  published on GitHub and never reached the tap.
+
 ## 0.4.18 — 2026-12-20
 
 - Adopts the maelys-release candidate `36195ed`, whose `tap.yml` ends by
