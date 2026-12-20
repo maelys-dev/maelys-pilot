@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.19 — 2026-12-20
 
 - The formula template no longer names its placeholders in a comment. The
   render replaces them there too, and the comment became a line of 197
