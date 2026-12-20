@@ -2,9 +2,9 @@
 # frozen_string_literal: true
 
 # The pilot's formula, rendered by the socle's tap workflow from this
-# template: @VERSION@, @URL@ and @SHA256@ become the source archive of one
-# tag. It exists so that the socle's Homebrew path -- render, bottle, pour,
-# test, publish -- runs on the pilot before it runs on a product.
+# template: its version, URL and digest become those of the source archive of
+# one tag. It exists so that the socle's Homebrew path -- render, bottle,
+# pour, test, publish -- runs on the pilot before it runs on a product.
 class MaelysPilot < Formula
   desc "Smallest product the Maelys socle can release, kept to try its writes"
   homepage "https://github.com/maelys-dev/maelys-pilot"
