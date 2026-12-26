@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   check:
-    uses: maelys-dev/maelys-release/.github/workflows/check-product.yml@c53e6fbaffe098c835768e8315326d1fcee4af30 # untagged
+    uses: maelys-dev/maelys-release/.github/workflows/check-product.yml@240cbed5902e2d1979facfdb1e32c0e655bdc15c # untagged
     with:
       product: maelys-pilot
 

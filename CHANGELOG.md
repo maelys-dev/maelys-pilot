@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.21 — 2026-12-26
+
+- Adopts the maelys-release candidate `240cbed`, whose `cut` notes a CI
+  that a hand starts instead of refusing it. This product's `ci.yml` starts
+  by itself on a pull request into `main` and on a push to `main`: the plan
+  of 0.4.21 must still say so in two lines, without that note, and the cut
+  go through unchanged.
+- Nothing else changes here.
+
 ## 0.4.20 — 2026-12-26
 
 - Adopts the maelys-release candidate `c53e6fb`, whose `cut` reads
