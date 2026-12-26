@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.22 — 2026-12-26
+
+- Adopts the maelys-release candidate `d7cce6d`, whose `cut` waits for the
+  checks a product names, and declares four of them under `[cut] require`:
+  the three legs of the shared CI and the job of this repository's own. The
+  plan of 0.4.22 must list the four, and `cut` sign the tag only once each
+  has succeeded on the merge commit.
+- Nothing else changes here.
+
 ## 0.4.21 — 2026-12-26
 
 - Adopts the maelys-release candidate `240cbed`, whose `cut` notes a CI
