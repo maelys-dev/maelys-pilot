@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.23 — 2026-12-26
+
+- Adopts the maelys-release candidate `b0b4037`, built on maelys-cli
+  v0.16.0, which reads the command from the first words of the line. Every
+  call the shared workflows make to the socle must go through unchanged,
+  from the check of a pull request to the formula in the tap.
+- The managed texts are those of maelys-release 0.72.0: they say who starts
+  a workflow by hand, and how a refused run is run again.
+- Nothing else changes here.
+
 ## 0.4.22 — 2026-12-26
 
 - Adopts the maelys-release candidate `d7cce6d`, whose `cut` waits for the
