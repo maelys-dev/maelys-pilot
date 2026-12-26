@@ -1,6 +1,6 @@
 name: release
 
-# Managed by maelys-release untagged (0.69.0). Regenerate with
+# Managed by maelys-release untagged (0.70.0). Regenerate with
 # 'maelys-release adopt' of maelys-release; do not edit by hand.
 on:
   push:
@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   release:
-    uses: maelys-dev/maelys-release/.github/workflows/release.yml@36195ed1ca289c7f72f4fcfe5468745f5c104733 # untagged
+    uses: maelys-dev/maelys-release/.github/workflows/release.yml@c53e6fbaffe098c835768e8315326d1fcee4af30 # untagged
     permissions:
       contents: write
       id-token: write
@@ -33,7 +33,7 @@ jobs:
   tap-maelys-pilot:
     needs: release
     if: needs.release.result == 'success'
-    uses: maelys-dev/maelys-release/.github/workflows/tap.yml@36195ed1ca289c7f72f4fcfe5468745f5c104733 # untagged
+    uses: maelys-dev/maelys-release/.github/workflows/tap.yml@c53e6fbaffe098c835768e8315326d1fcee4af30 # untagged
     permissions:
       contents: write
       id-token: write

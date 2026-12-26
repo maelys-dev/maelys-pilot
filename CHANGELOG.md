@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.20 — 2026-12-26
+
+- Adopts the maelys-release candidate `c53e6fb`, whose `cut` reads
+  `.github/workflows` before it writes, and refuses when no workflow starts
+  on the release commit or on its merge commit. This product's `ci.yml`
+  runs on a pull request into `main` and on a push to `main`: the plan of
+  0.4.20 must say so in two lines, and the cut go through unchanged.
+- Nothing else changes here.
+
 ## 0.4.19 — 2026-12-20
 
 - The formula template no longer names its placeholders in a comment. The
