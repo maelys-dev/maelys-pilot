@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.25 — 2026-12-31
+
+- Adopts the maelys-release candidate `72d1d21`, built on maelys-cli
+  v0.16.3. The managed texts say that the authors of a commit are people,
+  and that each clone needs its pre-push hook once.
+- Nothing else changes here: the release must go through as 0.4.24 did.
+
 ## 0.4.24 — 2026-12-31
 
 - Adopts the maelys-release candidate `e5c6536`, which refuses a commit that
