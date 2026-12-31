@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.24 — 2026-12-31
+
+- Adopts the maelys-release candidate `e5c6536`, which refuses a commit that
+  credits a coding tool, before its push and before a release. No commit
+  here credits one: the plan of 0.4.24 must say nothing of it, and the cut
+  go through unchanged.
+- Nothing else changes here.
+
 ## 0.4.23 — 2026-12-26
 
 - Adopts the maelys-release candidate `b0b4037`, built on maelys-cli
